@@ -18,11 +18,9 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
-Откройте [http://127.0.0.1:3000](http://127.0.0.1:3000). Первая сборка может занять время.
+Открыть [http://127.0.0.1:3000](http://127.0.0.1:3000).
 
 ## Проверка
-
-Для создания демонстрационных товаров нужен Python 3:
 
 ```bash
 python3 demo/seed.py
@@ -32,4 +30,4 @@ python3 demo/seed.py
 
 [Документация API](docs/API.md)
 
-Для остановки выполните `docker compose down`. Данные сохранятся.
+Для остановки - `docker compose down`.
