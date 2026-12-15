@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+bin/
+*.log
+*.zip
+
+demo/images/
+
+frontend/
